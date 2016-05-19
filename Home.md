@@ -1,1 +1,7 @@
 Welcome to the openrw wiki!
+
+# Community
+IRC: \#openrw @ freenode
+
+# Media
+Some old screenshots and videos can be found on [[Old Stuff]].
