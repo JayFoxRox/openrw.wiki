@@ -1,31 +1,5 @@
-# Building
-
-## Install dependencies
-### Ubuntu
-```
-apt-get install libbullet-dev libsfml-dev libmad0-dev libglm-dev
-```
-Unit tests also require boost test
-
-### Mac
-Mac users should install Xcode and those packages from Homebrew:
-
-brew install boost bullet glm mad sfml
-
-## Configure build
-
-Global Options:
-
-* BUILD_TESTS — Build the test suite
-* BUILD_VIEWER - Build the Qt GUI for viewing data
-* BUILD_SCRIPT_TOOL - Build the script dissassembler
-
-### Quick start
-```
-$ mkdir build
-$ cd build
-$ cmake ../ -DCMAKE_BUILD_TYPE=Release
-```
+# Building OpenRW
+See [Building](https://github.com/rwengine/openrw/wiki/Building)
 
 # Running
 
