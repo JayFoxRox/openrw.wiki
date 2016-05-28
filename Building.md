@@ -3,9 +3,9 @@
 ## Linux
 ### Ubuntu
 ```
-apt-get install libbullet-dev libsfml-dev libmad0-dev
+apt-get install libbullet-dev libsfml-dev libmad0-dev libglm-dev
 ```
-Ubuntu does not package the cmake configuration for glm, install 0.9.7 from https://github.com/g-truc/glm.git
+
 
 ## Mac OS
 Mac users should install Xcode and those packages from Homebrew:
