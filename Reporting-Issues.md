@@ -1,3 +1,6 @@
+# Crashes
+If you are reporting a crash, please include a back trace.
+
 # Script issues 
 
 To help with resolving issues related to scripts, include the follow information when reporting missing opcodes or non-functional scripts:
