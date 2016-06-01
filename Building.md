@@ -10,7 +10,7 @@ apt-get install libbullet-dev libsfml-dev libmad0-dev libglm-dev libsndfile-dev
 ## Mac OS
 Mac users should install Xcode and those packages from Homebrew:
 ```
-brew install cmake boost bullet glm libsndfile mad sfml
+brew install cmake boost bullet glm libsndfile mad openal-soft sfml
 ```
 
 # Build
@@ -27,4 +27,3 @@ The default build configuration will only build rwgame. To build other component
 * BUILD_TESTS — Build the test suite
 * BUILD_VIEWER — Build the Qt GUI for viewing data
 * BUILD_SCRIPT_TOOL — Build the script disassembler
-
