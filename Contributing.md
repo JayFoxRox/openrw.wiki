@@ -1,0 +1,17 @@
+## Submitting Pull Requests
+
+If you are submitting a pull request for OpenRW:
+
+1. Include a reference to any issue the pull request is intended to address.
+2. Submit unrelated changes in different pull requests.
+3. If you aren't ready to merge your changes but are looking for feedback, include "[not ready]" in the title.
+
+## Guidelines
+### What will be accepted
+* Changes that increase compatibility with the game data.
+* Fixes for technical issues, such as wide-screen or UHD resolution support.
+
+### What will not be accepted
+* Changes where the ownership of the code is in question.
+* Changes to support non-GTA titles.
+
