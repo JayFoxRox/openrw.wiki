@@ -11,6 +11,7 @@ If you are submitting a pull request for OpenRW:
 ### What will be accepted
 * Changes that increase compatibility with the game data.
 * Fixes for technical issues, such as wide-screen or UHD resolution support.
+* Feature enhancements, such as improved support for different input schemes.
 
 ### What will not be accepted
 * Changes where the ownership of the code is in question.
