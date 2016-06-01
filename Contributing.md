@@ -5,6 +5,7 @@ If you are submitting a pull request for OpenRW:
 1. Include a reference to any issue the pull request is intended to address.
 2. Submit unrelated changes in different pull requests.
 3. If you aren't ready to merge your changes but are looking for feedback, include "[not ready]" in the title.
+4. Changes in behaviour should be shown to match the behaviour in the original game, if applicable.
 
 ## Guidelines
 ### What will be accepted
