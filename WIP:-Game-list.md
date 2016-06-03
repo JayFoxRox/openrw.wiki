@@ -1,11 +1,11 @@
 <table>
 <tr>
-<td></td>
-<td>PS2</td><td>Windows</td><td>Xbox</td><td>OS X</td><td>iOS</td><td>Android</td><td>PS3</td><td>Fire OS</td><td>PS4</td><td>PSP</td><td>Windows Phone</td>
+<th></td>
+<th>PS2</th><th>Windows</th><th>Xbox</th><th>OS X</th><th>iOS</th><th>Android</th><th>PS3</th><th>Fire OS</th><th>PS4</th><th>PSP</th><th>Windows Phone</th>
 </tr>
 
 <tr>
-<td>GTA3</td>
+<th>GTA3</th>
 <td>NA 22 October 2001;EU 26 October 2001;AUS 26 October 2001</td>
 <td>NA 21 May 2002;EU 24 May 2002;AUS 24 May 2002</td>
 <td>NA 31 October 2003;EU 2 January 2004;AUS 2 January 2004</td>
@@ -18,6 +18,7 @@
 <td>/</td>
 <td>/</td>
 </tr>
+
 
 <tr>
 <td>GTA VC</td>
@@ -61,6 +62,7 @@
 
 TODO:
 
+- [ ] Add developer to list
 - [ ] Add list with games which are NOT supported. NEVER. EVER.
 - [ ] List candidates: Bully and some version of CW?
 - [ ] Confirm game dates
