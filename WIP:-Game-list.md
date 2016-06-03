@@ -49,18 +49,22 @@
 <td>WW 27 January 2014</td>
 </tr>
 
-</table>
-|---------|-----|----|------|-----|
+<tr>
+<td>GTA LCS</td>
+</tr>
 
-Tmp:
-| GTA LCS |     |    |      |     |
-| GTA VCS |     |    |      |     |
-|---------|-----|----|------|-----|
+<tr>
+<td>GTA VCS</td>
+</tr>
+
+</table>
 
 TODO:
 
+- [ ] Add list with games which are NOT supported. NEVER. EVER.
+- [ ] List candidates: Bully and some version of CW?
 - [ ] Confirm game dates
 - [ ] Add LCS / VCS
-- [ ] Add re-releases and version numbers
+- [ ] Add re-releases (japanese?) and version numbers
 - [ ] Figure out version differences and add them somewhere
 - [ ] Consider another form for this
