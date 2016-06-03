@@ -62,6 +62,7 @@
 
 TODO:
 
+- [ ] Transpose table for readability?
 - [ ] Add developer to list
 - [ ] Add list with games which are NOT supported. NEVER. EVER.
 - [ ] List candidates: Bully and some version of CW?
