@@ -1,3 +1,8 @@
+
+List moved to https://docs.google.com/spreadsheets/d/1xecNKfEIyUH6TlL_G3lt2Zah1pdXfTEu2uQuDv-6Lso/edit?usp=sharing
+
+Sources will be added soon!
+
 <table>
 <tr>
 <th></td>
