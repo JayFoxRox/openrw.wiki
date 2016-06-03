@@ -51,11 +51,32 @@
 </tr>
 
 <tr>
-<td>GTA LCS</td>
+<th>GTA LCS</th>
+<td>PlayStation 2
+NA 6 June 2006
+EU 23 June 2006</td>
+<td></td>
+<td></td>
+<td></td>
+<td>iOS
+WW 17 December 2015</td>
+<td>Android
+WW 10 February 2016</td>
+<td>PlayStation 3
+NA 2 April 2013
+EU 3 April 2013</td>
+<td>Fire OS
+WW 10 March 2016</td>
+<td></td>
+<td>PlayStation Portable
+NA 24 October 2005
+EU 28 October 2005
+AUS 2 December 2005</td>
+<td></td>
 </tr>
 
 <tr>
-<td>GTA VCS</td>
+<th>GTA VCS</th>
 </tr>
 
 </table>
