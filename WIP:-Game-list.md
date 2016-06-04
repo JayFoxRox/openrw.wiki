@@ -1,7 +1,17 @@
 
 List moved to https://docs.google.com/spreadsheets/d/1xecNKfEIyUH6TlL_G3lt2Zah1pdXfTEu2uQuDv-6Lso/edit?usp=sharing
 
-Sources will be added soon!
+Sources:
+
+* http://www.gtamodding.com/wiki/RenderWare
+* https://en.wikipedia.org/wiki/Grand_Theft_Auto_III
+* https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City
+* https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas
+* https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Liberty_City_Stories
+* https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories
+* https://en.wikipedia.org/wiki/Bully_(video_game)
+
+---
 
 <table>
 <tr>
